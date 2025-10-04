@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mesut Buğra Uysal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            text-align: center;
+        }
+        a {
+            text-decoration: none;
+        }
+        button {
+            margin: 5px;
+            padding: 10px 20px;
+            border-radius: 6px;
+            border: 2px solid #333;
+            background: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            transform: scale(1.2);
+            border-color: red;
+        }
+        #text {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        section {
+            margin: 40px auto;
+            max-width: 800px;
+            text-align: left;
+        }
+        h2 {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .project {
+            margin-bottom: 15px;
+            padding: 10px;
+            background: #f7f7f7;
+            border-radius: 6px;
+        }
+        .project a {
+            color: #0077cc;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="text"></h1>
+
+    <!-- Butonlar -->
+    <button><a target="_blank" href="https://github.com/bugra123uysal">Github</a></button>
+    <button><a target="_blank" href="https://www.linkedin.com/in/mesut-bu%C4%9Fra-uysal-16a1bb288/">Linkedin</a></button>
+    <button><a target="_blank" href="https://www.upwork.com/freelancers/~015e0a036d877c7430">Upwork</a></button>
+
+    <!-- Hakkımda -->
+    <section id="about">
+        <h2>Hakkımda</h2>
+        <p>Ben Mesut Buğra Uysal. Veri analizi, veri mühendisliği ve yazılım geliştirme alanlarında çalışıyorum. 
+        Python, Pandas, NumPy, SQL ve görselleştirme kütüphaneleriyle deneyim sahibiyim.  
+        Finans, ekonomi ve makine öğrenmesi projelerine ilgi duyuyorum.  
+        Amacım, verileri işleyerek anlamlı içgörüler çıkarmak ve gerçek dünya problemlerine çözümler geliştirmektir.</p>
+    </section>
+
+    <!-- Projeler -->
+   <section id="projects">
+    <h2>Projeler</h2>
+
+    <div class="project">
+        <p>📊 <a href="https://github.com/bugra123uysal/stock-market-" target="_blank">Borsa Analizi</a> — Hisse senedi verilerinin analizi ve görselleştirilmesi</p>
+    </div>
+
+    <div class="project">
+        <p>🤖 <a href="https://github.com/bugra123uysal/Live-Stock-Telegram-Bot" target="_blank">Live Stock Telegram Bot</a> — Canlı hisse verilerini Telegram üzerinden bildiren bot</p>
+    </div>
+
+    <div class="project">
+        <p>💹 <a href="https://github.com/bugra123uysal/coingecko_data_project" target="_blank">Coingecko Data Project</a> — Kripto para verilerini çekip analiz eden proje</p>
+    </div>
+
+    <div class="project">
+        <p>📺 <a href="https://github.com/bugra123uysal/youtube_apii" target="_blank">YouTube API Projesi</a> — YouTube verilerini API ile çekip analiz eden proje</p>
+    </div>
+</section>
+    <script>
+        const text = "Merhaba Ben Mesut Buğra Uysal";
+        let i = 0;
+        function typing() {
+            if (i < text.length) {
+                document.getElementById("text").innerHTML += text.charAt(i);
+                i++;
+                setTimeout(typing, 100);
+            }
+        }
+        typing();
+    </script>
+</body>
+</html>
